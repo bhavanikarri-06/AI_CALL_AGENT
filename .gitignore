@@ -1,0 +1,18 @@
+
+
+# Environment secrets
+.env
+**/.env
+
+# Python temporary files
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+myenv/
+
+# Local executable and booking data
+AI_CALL/ngrok.exe
+AI_CALL/student_bookings.json
